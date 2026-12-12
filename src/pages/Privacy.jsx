@@ -1,0 +1,2 @@
+import {useLang} from '../lang';
+export default function Privacy(){const {t,pick}=useLang();return(<><h2>{t.privh}</h2><div className="card"><ul>{t.priv.map((p,i)=><li key={i}>{p}</li>)}</ul></div><div className="card">{pick({en:'Quick exit opens google.com in place of this page. It does not erase your browser history, so use a private window if you need to.',hi:'तुरंत बाहर निकलें इस पेज की जगह google.com खोलता है। यह ब्राउज़र हिस्ट्री नहीं मिटाता, ज़रूरत हो तो प्राइवेट विंडो इस्तेमाल करें।'})}</div></>)}
